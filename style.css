@@ -1,0 +1,51 @@
+body {
+    display: flex;
+    flex-grow: 1;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    margin: 0 auto;
+    max-width: 900px;
+    line-height: 1.4;
+    font-size: 17px;
+    background-color: #050011;
+    color: #fafafa;
+    font-family: 'Arial';
+    margin-bottom: 3em;
+}
+
+.title {
+    text-align: center;
+}
+
+.container {
+    background-color: #383838;
+    width: 768px;
+    margin-bottom: 3em;
+}
+
+.navegate {
+    text-align: center;
+}
+
+.navegate * {
+    margin: 0 1em;
+    text-decoration: none;
+    font-size: 25px;
+    color: inherit;
+}
+
+#panel {
+    width: 100%;
+    min-width: 256px;
+    image-rendering: pixelated;
+}
+
+#text {
+    margin: 1.5em;
+}
+
+#pagenumber {
+    width: 2.5em;
+    font-size: 20px;
+    color: black;
+}

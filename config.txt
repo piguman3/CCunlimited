@@ -1,0 +1,2 @@
+minpage=1
+maxpage=5
