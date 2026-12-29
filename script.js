@@ -1,14 +1,6 @@
 let params = new URLSearchParams(document.location.search);
 let pagenum = parseInt(params.get("page"), 10);
 
-// TODO: 
-//  [X] make buttons (on panel and on navegation bar)  
-//  [X] add support for absolute page switching 
-//  [X] make minpage and maxpage cases redirect rather than display
-//  [ ] design the characters
-//  [ ] redo page 4
-//  [ ] start work on the rest of the pages (do a todo list for it)
-
 const panel = document.getElementById("panel");
 const text = document.getElementById("text");
 const pageLink = "/?page=";
