@@ -1,2 +1,2 @@
 minpage=1
-maxpage=14
+maxpage=30
