@@ -73,6 +73,10 @@ function main() {
                 const firstHalf = line.substring(0, colonindex+1);
                 const secondHalf = line.substring(colonindex+1);
 
+                if (secondHalf=="(No text)") {
+                    return;
+                }
+
                 const para = document.createElement("p");
 
                 if (colonindex>0) {

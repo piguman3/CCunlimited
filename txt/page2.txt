@@ -1,0 +1,1 @@
+Rob: The B2 generator broke, or, well, at least it has stopped giving any signals.
