@@ -2,4 +2,6 @@ Mike: There's like a million turtles.
 Rob: What?? Oh. OH. That's what the yellow stuff is.
 Mike: Is the camera that bad...?
 Rob: Well. Anyway. That generator is just gone then. But where did these turtles come from?
-Mike: Maybe some self-replication script went ate up the materials of the generator?
+Mike: Maybe some self-replication script...?
+Rob: Wait, isn't this the place where we store all our backups?
+Mike: Oh no.
