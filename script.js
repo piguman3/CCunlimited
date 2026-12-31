@@ -27,7 +27,6 @@ document.onkeyup = function (e) {
   }
 }
 
-
 function main() {
     const basepanelurl = "gif/pageNUMBER.gif";
     const basetexturl = "txt/pageNUMBER.txt";
@@ -68,13 +67,34 @@ function main() {
             const textelem = document.getElementById("text");
             textelem.innerText = ""; // Remove "Unknown Page"
 
-            for (let line of text.split("\n")) {
+            let isCode = false;
+            let codeBlock;
+            
+            const lines = text.split("\n");
+
+            for (const [index, line] of lines.entries()) {
                 const colonindex = line.indexOf(":");
                 const firstHalf = line.substring(0, colonindex+1);
                 const secondHalf = line.substring(colonindex+1);
 
                 if (secondHalf=="(No text)") {
                     return;
+                } else if (secondHalf=="```") {
+                    isCode = !isCode;
+
+                    if (isCode) {
+                        const preblock = document.createElement("pre");
+                        codeBlock = document.createElement("code");
+                        preblock.appendChild(codeBlock);
+                        
+                        textelem.appendChild(preblock);
+                    }
+                    continue;
+                }
+
+                if (isCode) {
+                    codeBlock.appendChild(document.createTextNode(line+"\n"));
+                    continue;
                 }
 
                 const para = document.createElement("p");
@@ -89,12 +109,10 @@ function main() {
 
                 textelem.appendChild(para);
             }
+
+            hljs.highlightAll();
         })
         .catch((e) => console.error("Failed to load text box, status " + e));
-
-    // Navegation buttons
-
-
 }
 
 fetch("config.txt")

@@ -1,1 +1,21 @@
-(No text)
+> edit mininglaser.lua
+```
+local mods = peripheral.find("manipulator")
+
+while true do
+    local scan = mods.scan()
+    for k,b in pairs(scan) do
+        if string.find(b.name, "turtle") then --"iron_ore") then
+            local x,y,z = b.x, b.y, b.z
+            
+            local yaw = math.atan2(-x, z)
+            local pitch = -math.atan2(y, math.sqrt(x * x + z * z))
+            
+            mods.fire(math.deg(yaw), math.deg(pitch), 5)
+        end
+    end
+    
+    sleep(0.2)
+end
+```
+> mininglaser.lua
