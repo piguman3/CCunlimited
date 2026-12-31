@@ -3,7 +3,7 @@ let pagenum = parseInt(params.get("page"), 10);
 
 const panel = document.getElementById("panel");
 const text = document.getElementById("text");
-const pageLink = "/CCunlimited/?page=";
+const pageLink = "?page=";
 
 let config = {
     "minpage": 1,
